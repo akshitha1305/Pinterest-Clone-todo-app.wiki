@@ -9,17 +9,14 @@ bcrypt is a hashing algorithm designed for securely storing passwords. By hashin
 Here's an example of how to hash a password using bcrypt:
 `const bcrypt = require('bcryptjs');
 
-// Number of rounds for generating salt
 const saltRounds = 10;
 
-// Function to hash a password
 const hashPassword = async (password) => {
     const salt = await bcrypt.genSalt(saltRounds);
     const hashedPassword = await bcrypt.hash(password, salt);
     return hashedPassword;
 };
 
-// Example usage in registration
 const hashedPassword = await hashPassword(userPassword);
 `
 ### Storing Hashed Password in Database:
