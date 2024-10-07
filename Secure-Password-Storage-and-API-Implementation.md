@@ -18,8 +18,8 @@ const hashPassword = async (password) => {
     return hashedPassword;
 };
 
-const hashedPassword = await hashPassword(userPassword);
-`
+const hashedPassword = await hashPassword(userPassword);`
+
 ### Storing Hashed Password in Database:
 The hashed password is stored in the database in place of the plain-text password. This ensures that even in the case of a database breach, user passwords remain secure.
 
