@@ -28,11 +28,11 @@ The hashed password is stored in the database in place of the plain-text passwor
 ## 2. Create a SQL Database Schema
 ### Schema:
 We’ll store user credentials in a database table. The schema includes fields for username, email, and the securely hashed password.
-`CREATE TABLE users ( <br/>
-    id SERIAL PRIMARY KEY, <br/>
-    username VARCHAR(255) UNIQUE NOT NULL, <br/>
-    email VARCHAR(255) UNIQUE NOT NULL, <br/>
-    password VARCHAR(255) NOT NULL <br/>
+`CREATE TABLE users ( 
+    id SERIAL PRIMARY KEY,
+    username VARCHAR(255) UNIQUE NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    password VARCHAR(255) NOT NULL
 );
 `
 # User Registration and Login
