@@ -4,6 +4,7 @@ This section outlines the steps for securely storing user account credentials, s
 ### 1. Research and Implement bcrypt for Password Storage
 bcrypt is a hashing algorithm designed for securely storing passwords. By hashing passwords, we ensure that even if the database is compromised, attackers won't have access to the actual passwords.
 ### bcrypt Installation:
+
 `npm install bcryptjs`
 ### Hashing a Password:
 Here's an example of how to hash a password using bcrypt:
