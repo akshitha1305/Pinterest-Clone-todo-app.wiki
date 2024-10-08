@@ -105,5 +105,4 @@ The login API authenticates users by validating their email and checking if the 
     } catch (err) {
         res.status(500).json({ message: 'Server error', error: err });
     }
-});
-`
+});`
