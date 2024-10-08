@@ -87,7 +87,8 @@ The login API authenticates users by validating their email and checking if the 
 * email: The user’s email.
 * password: The user’s password (will be checked against the stored hashed password).
 ### Code for User Login:
-`router.post('/login', async (req, res) => {
+```
+router.post('/login', async (req, res) => {
     const { email, password } = req.body;
 
     try {
@@ -107,4 +108,5 @@ The login API authenticates users by validating their email and checking if the 
     } catch (err) {
         res.status(500).json({ message: 'Server error', error: err });
     }
-});`
+});
+```
