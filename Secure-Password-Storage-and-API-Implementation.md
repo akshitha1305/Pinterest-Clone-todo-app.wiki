@@ -20,7 +20,7 @@ const hashPassword = async (password) => {
     return hashedPassword;
 };
 // Example usage in registration
-const hashedPassword = await hashPassword(userPassword);
+const hashedPassword = await hashPassword(userPassword);```
 
 ### Storing Hashed Password in Database:
 The hashed password is stored in the database in place of the plain-text password. This ensures that even in the case of a database breach, user passwords remain secure.
@@ -34,7 +34,7 @@ CREATE TABLE users (
     username VARCHAR(255) UNIQUE NOT NULL,
     email VARCHAR(255) UNIQUE NOT NULL,
     password VARCHAR(255) NOT NULL
-);
+);```
 
 # User Registration and Login
 ## Purpose:
