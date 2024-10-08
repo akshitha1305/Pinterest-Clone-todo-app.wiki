@@ -6,6 +6,10 @@ bcrypt is a hashing algorithm designed for securely storing passwords. By hashin
 ### bcrypt Installation:
 
 `npm install bcryptjs`
+
+### Storing Hashed Password in Database:
+The hashed password is stored in the database in place of the plain-text password. This ensures that even in the case of a database breach, user passwords remain secure.
+
 ### Hashing a Password:
 Here's an example of how to hash a password using bcrypt:
 
@@ -21,9 +25,6 @@ const hashPassword = async (password) => {
 };
 // Example usage in registration
 const hashedPassword = await hashPassword(userPassword);```
-
-### Storing Hashed Password in Database:
-The hashed password is stored in the database in place of the plain-text password. This ensures that even in the case of a database breach, user passwords remain secure.
 
 ## 2. Create a SQL Database Schema
 ### Schema:
