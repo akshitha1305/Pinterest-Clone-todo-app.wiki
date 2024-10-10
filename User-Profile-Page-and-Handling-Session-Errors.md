@@ -28,9 +28,9 @@ export default ProfileHeader;
 ```
 
 ## Functionality
-Avatar: Displays the first letter of the user’s name in uppercase inside a circle.
-User Name: The user's full name is displayed as a heading.
-Username: The user’s username is displayed as a label prefixed by an "@".
+* Avatar: Displays the first letter of the user’s name in uppercase inside a circle.
+* User Name: The user's full name is displayed as a heading.
+* Username: The user’s username is displayed as a label prefixed by an "@".
 
 
 ## ProfileHeader.css
@@ -75,19 +75,19 @@ This file contains the styles for the ProfileHeader component, ensuring a clean 
 ```
 
 ## Styles Breakdown
-header__container: Centralizes the content and adds spacing below.
-avatar__wrapper: Ensures the avatar is centered and padded.
-avatar: Creates a circular container to display the user’s initials.
-username: Simple styling for the username with margin and text color.
+* header__container: Centralizes the content and adds spacing below.
+* avatar__wrapper: Ensures the avatar is centered and padded.
+* avatar: Creates a circular container to display the user’s initials.
+* username: Simple styling for the username with margin and text color.
 
 ## Reducers
 
 ### RootReducer.js
 The rootReducer combines different reducers to manage the global state. It includes:
 
-sessionReducer: Manages user session data.
-sessionErrorReducer: Handles errors related to the session.
-pinReducer: Manages data related to pins (e.g., saved pins).
+* sessionReducer: Manages user session data.
+* sessionErrorReducer: Handles errors related to the session.
+* pinReducer: Manages data related to pins (e.g., saved pins).
 
 
 ``` react 
@@ -135,7 +135,7 @@ export default sessionReducer;
 
 ```
 
-### SET_CURRENT_USER: Updates the state with the authenticated user's information.
+*  SET_CURRENT_USER: Updates the state with the authenticated user's information.
 
 ## pinReducer.js
 This reducer manages the pin feed and saved pins for the user.
@@ -190,11 +190,11 @@ const pinReducer = (state = INITIAL_STATE, action) => {
 export default pinReducer;
 ```
 
-FETCH_SAVED_PINS: Retrieves saved pins.
-SET_FEED: Sets the feed for the user.
-SAVE_PIN: Adds a pin to the saved list.
-DELETE_SAVED_PIN: Removes a pin from the saved list.
-CREATE_CUSTOM_PIN: Adds a custom pin to the feed.
+* FETCH_SAVED_PINS: Retrieves saved pins.
+* SET_FEED: Sets the feed for the user.
+* SAVE_PIN: Adds a pin to the saved list.
+* DELETE_SAVED_PIN: Removes a pin from the saved list.
+* CREATE_CUSTOM_PIN: Adds a custom pin to the feed.
 
 
 
