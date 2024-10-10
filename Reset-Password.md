@@ -1,6 +1,6 @@
 # Component: ChangePassword
 ## Overview
-The ChangePass component provides users with a form to change their password. It allows users to input their current password and a new password, and upon submission, the data is dispatched to the backend for validation and updating. If there are any errors, such as missing input or a session error, the component displays appropriate error messages to the user.
+The ChangePassword component provides users with a form to change their password. It allows users to input their current password and a new password, and upon submission, the data is dispatched to the backend for validation and updating. If there are any errors, such as missing input or a session error, the component displays appropriate error messages to the user.
 ### Key Features
 * Password Input Validation
 * Error Handling
