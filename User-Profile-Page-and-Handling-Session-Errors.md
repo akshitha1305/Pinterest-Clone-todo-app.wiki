@@ -1,12 +1,14 @@
-**ProfileHeader Component**
+# ProfileHeader Component
 
-ProfileHeader.js
+## ProfileHeader.js
 
 This file is responsible for rendering the user’s profile header, displaying basic information such as the name, username, and avatar.
 
-Code Overview
+### Code Overview
 
-`import React from "react";
+``` react 
+
+import React from "react";
 import "./ProfileHeader.css";
 
 const ProfileHeader = ({ user }) => {
@@ -22,21 +24,23 @@ const ProfileHeader = ({ user }) => {
 };
 
 export default ProfileHeader;
-`
 
-Functionality
+```
+
+## Functionality
 Avatar: Displays the first letter of the user’s name in uppercase inside a circle.
 User Name: The user's full name is displayed as a heading.
 Username: The user’s username is displayed as a label prefixed by an "@".
 
 
-ProfileHeader.css
+## ProfileHeader.css
 
 This file contains the styles for the ProfileHeader component, ensuring a clean and responsive design.
 
-Key Styles
+### Key Styles
 
-`.header__container {
+``` react 
+.header__container {
     display: flex;
     flex-direction: column;
     margin-bottom: 48px;
@@ -68,17 +72,17 @@ Key Styles
     color: #111;
     margin: 4px 0;
 }
-`
+```
 
-Styles Breakdown
+## Styles Breakdown
 header__container: Centralizes the content and adds spacing below.
 avatar__wrapper: Ensures the avatar is centered and padded.
 avatar: Creates a circular container to display the user’s initials.
 username: Simple styling for the username with margin and text color.
 
-Reducers
+## Reducers
 
-RootReducer.js
+### RootReducer.js
 The rootReducer combines different reducers to manage the global state. It includes:
 
 sessionReducer: Manages user session data.
@@ -86,7 +90,9 @@ sessionErrorReducer: Handles errors related to the session.
 pinReducer: Manages data related to pins (e.g., saved pins).
 
 
-`import { combineReducers } from "redux";
+``` react 
+
+import { combineReducers } from "redux";
 import pinReducer from "./pinReducer";
 import sessionReducer from "./sessionReducer";
 import sessionErrorReducer from "./sessionErrorReducer";
@@ -98,12 +104,15 @@ const rootReducer = combineReducers({
 });
 
 export default rootReducer;
-`
 
-sessionReducer.js
+```
+
+## sessionReducer.js
 This reducer manages the current user's session, keeping track of whether the user is authenticated and their details.
 
-`import { SET_CURRENT_USER } from "../actions/session";
+``` react 
+
+import { SET_CURRENT_USER } from "../actions/session";
 
 const INITIAL_STATE = {
   isAuthenticated: false,
@@ -123,13 +132,16 @@ const sessionReducer = (state = INITIAL_STATE, action) => {
 };
 
 export default sessionReducer;
-`
-SET_CURRENT_USER: Updates the state with the authenticated user's information.
 
-pinReducer.js
+```
+
+### SET_CURRENT_USER: Updates the state with the authenticated user's information.
+
+## pinReducer.js
 This reducer manages the pin feed and saved pins for the user.
 
-`import {
+``` react 
+import {
   FETCH_SAVED_PINS,
   SET_FEED,
   SAVE_PIN,
@@ -176,7 +188,7 @@ const pinReducer = (state = INITIAL_STATE, action) => {
 };
 
 export default pinReducer;
-`
+```
 
 FETCH_SAVED_PINS: Retrieves saved pins.
 SET_FEED: Sets the feed for the user.
