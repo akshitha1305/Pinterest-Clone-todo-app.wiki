@@ -48,3 +48,19 @@ The purpose of this user story is to enable users to create and share visually e
 
 
 
+
+![image](https://github.com/user-attachments/assets/cd41110f-aee2-4e23-86ed-fdf021bcb827)
+
+
+
+* This interface provides users with a straightforward way to add new pins to their collection by entering relevant details in the form.
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/503c0d68-2835-4b3c-a346-8b377bc2bad0)
+* This image shows a "Create Pin" page where user has filled in the fields with a title ("cat image") and an image URL, and they can   
+  submit this information by clicking the red "Create Pin" button. 
+* This interface allows users to add new pins to their boards
