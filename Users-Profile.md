@@ -1,16 +1,16 @@
 # Like\Unlike
 
 **API Functions Documentation**
-_likePin_
+**_likePin_**
 Likes a pin for a specific user.
 
-Code Parameters:
+Code:
 
-userId (String): The ID of the user.
-photoUrl (String): The URL of the photo to be liked.
+**userId** (String): The ID of the user.
+**photoUrl** (String): The URL of the photo to be liked.
 Usage:
 
-Code:90z
+Code:
 
 await likePin({ userId: 'user123', photoUrl: 'https://Unsplash## ## .com/photo.jpg' });
 Endpoint:
@@ -71,10 +71,6 @@ Payload: { title: String, imageUrl: String }
 getRandomPins
 Fetches random pins.
 
-Parameters:
-
-None
-Usage:
 
 javascript
 
@@ -110,3 +106,6 @@ export const createPin = async ({ userId, title, imageUrl }) => {
 export const getRandomPins = async () => {
   return await instance.get("/get/random-pins"); // Assuming you have an endpoint like /api/random-pins
 };
+
+
+
