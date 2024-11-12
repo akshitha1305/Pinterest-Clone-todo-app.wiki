@@ -112,7 +112,7 @@ module.exports = mongoose.model('User', userSchema);
 
 ![image](https://github.com/user-attachments/assets/f60ac6f2-b410-41bc-a85b-b504ec445c22)
 
-![image](https://github.com/user-attachments/assets/76aa8a39-4aaf-4481-926a-c8789ad519e5)
+![image](https://github.com/user-attachments/assets/ed2a92a4-2d06-49aa-9c0d-40443e95a9f9)
 
 
 
