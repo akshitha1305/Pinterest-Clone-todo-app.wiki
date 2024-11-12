@@ -93,3 +93,26 @@ const userSchema = new mongoose.Schema({
 
 module.exports = mongoose.model('User', userSchema);
 
+```
+
+## Steps to Use the Feature
+1. Initiate a Search
+* Enter the desired name or keyword in the search bar and press enter.
+
+![image](https://github.com/user-attachments/assets/7e247066-6987-4326-b1b1-eafd79d0632b)
+
+2. View Search Results
+* A list of users matching the search query will appear, each with a profile picture, name, and a follow/unfollow button.
+
+![image](https://github.com/user-attachments/assets/b3770953-d051-46dc-adc9-1b4fcc75e873)
+
+3.Follow or Unfollow Users
+* To follow a user, click the "Follow" button next to their profile in the search results.
+* If already following, click the "Unfollow" button to remove them from your following list directly from the search results.
+
+![image](https://github.com/user-attachments/assets/f60ac6f2-b410-41bc-a85b-b504ec445c22)
+
+![image](https://github.com/user-attachments/assets/76aa8a39-4aaf-4481-926a-c8789ad519e5)
+
+
+
