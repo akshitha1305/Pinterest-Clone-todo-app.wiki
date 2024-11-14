@@ -34,13 +34,13 @@ All tasks are displayed in the order they were added. The list updates as you ad
 
 **Editing a Task:**
 
-Click the edit icon (✏️) next to a task to modify its description.
+Click the edit icon next to a task to modify its description.
 
 After editing, press "Enter" or click outside the input field to save the changes.
 
 **Deleting a Task:**
 
-Click the delete icon (🗑️) next to a task to remove it.
+Click the delete icon next to a task to remove it.
 
 **Local Storage and Reloading:**
 
