@@ -1,5 +1,3 @@
-# To-Do App :
-
 ## Overview
 
 This To-Do App allows users to efficiently manage their tasks. Users can add, edit, delete, and save tasks, with task persistence across sessions through local storage. Additionally, the app provides alerts for invalid inputs and ensures task descriptions display fully.
